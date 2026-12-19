@@ -66,7 +66,7 @@ section{padding:96px 0}
 .steps h3{font-size:21px;margin-bottom:10px}
 .steps p{color:var(--soft);font-size:15px;margin:0}
 /* topic finder */
-.topics{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.topics{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .topic{font:inherit;text-align:left;cursor:pointer;background:var(--white);border:1px solid var(--line);border-radius:3px;padding:18px 18px 16px;display:flex;flex-direction:column;gap:12px;transition:border-color .15s,box-shadow .15s,transform .15s;color:var(--ink)}
 .topic:hover{border-color:var(--brass);transform:translateY(-2px)}
 .topic[aria-pressed=true]{border-color:var(--navy);box-shadow:inset 0 0 0 1px var(--navy)}
@@ -128,10 +128,12 @@ section{padding:96px 0}
 .price b{font-family:'Fraunces',serif;font-weight:400;font-size:32px;color:var(--navy);white-space:nowrap}
 .price s{color:var(--soft);font-size:15px}
 .save{font-size:12px;font-weight:700;color:var(--wine);background:#f1e3dc;padding:4px 8px;border-radius:2px}
-.pack.all{background:linear-gradient(160deg,#fbf8f2,#efe5d4);box-shadow:inset 0 0 0 2px var(--brass)}
+.pack.all{grid-column:1/-1;background:linear-gradient(160deg,#fbf8f2,#efe5d4);box-shadow:inset 0 0 0 2px var(--brass)}
 .pack.all .ribbon{align-self:flex-start;font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;background:var(--brass);color:#fff;padding:5px 10px;margin-bottom:4px}
 .mosaic{display:grid;grid-template-columns:repeat(8,1fr);gap:4px}
 .mosaic img{border-radius:1px}
+.pack.all .mosaic{grid-template-columns:repeat(14,1fr)}
+@media(max-width:700px){.pack.all .mosaic{grid-template-columns:repeat(7,1fr)}}
 .anchor{display:inline-block;margin-top:18px;font-size:14px;color:rgba(244,238,227,.75);border:1px solid rgba(244,238,227,.25);padding:8px 14px;border-radius:2px}
 /* forms */
 .capture{display:grid;grid-template-columns:200px 1fr 1fr;gap:44px;align-items:center;background:var(--white);border:1px solid var(--line);padding:40px 44px;border-radius:3px}
@@ -287,7 +289,8 @@ fbq('init','904790012657176');fbq('track','PageView');fbq('track','ViewContent',
 <button class="topic" aria-pressed="false" data-f="limites"><span class="mini"><img src="img/clave-01.jpg" alt="" loading="lazy"><img src="img/clave-02.jpg" alt="" loading="lazy"><img src="img/clave-21.jpg" alt="" loading="lazy"></span><b>Límites y Autonomía</b><span>4 preguntas</span></button>
 <button class="topic" aria-pressed="false" data-f="pantallas"><span class="mini"><img src="img/clave-16.jpg" alt="" loading="lazy"><img src="img/clave-15.jpg" alt="" loading="lazy"><img src="img/clave-17.jpg" alt="" loading="lazy"></span><b>Pantallas, Juego y Aprendizaje</b><span>6 preguntas</span></button>
 <button class="topic" aria-pressed="false" data-f="embarazo"><span class="mini"><img src="img/clave-07.jpg" alt="" loading="lazy"><img src="img/clave-08.jpg" alt="" loading="lazy"><img src="img/clave-09.jpg" alt="" loading="lazy"></span><b>Embarazo, Alimentación y 1.000 días</b><span>4 preguntas</span></button>
-</div><button class="showall" data-f="all">o ver las 24 preguntas</button><div class="grid" hidden>
+<button class="topic" aria-pressed="false" data-f="apego"><span class="mini"><img src="img/clave-25.jpg" alt="" loading="lazy"><img src="img/clave-26.jpg" alt="" loading="lazy"><img src="img/clave-27.jpg" alt="" loading="lazy"></span><b>Apego y Autonomía</b><span>4 preguntas</span></button>
+</div><button class="showall" data-f="all">o ver las 28 preguntas</button><div class="grid" hidden>
 <article class="card" data-c="sueno"><a class="cv" href="#gratis"><span class="tag">Gratis</span><img loading="lazy" src="img/clave-03.jpg" alt="Portada: ¿Por qué mi bebé no duerme toda la noche?"></a>
 <div class="cat">Sueño y Separación</div><h3>¿Por qué mi bebé no duerme toda la noche?</h3><div class="row"><span>Gratis</span><a class="arrow" href="#gratis">Recibirla gratis </a></div></article>
 <article class="card" data-c="sueno"><a class="cv" href="https://www.earlygroundinstitute.com/product-page/hijo-se-resiste-a-la-siesta?utm_source=web&utm_medium=web-es"><img loading="lazy" src="img/clave-04.jpg" alt="Portada: ¿Por qué mi hijo se resiste a la siesta?"></a>
@@ -336,6 +339,14 @@ fbq('init','904790012657176');fbq('track','PageView');fbq('track','ViewContent',
 <div class="cat">Embarazo, Alimentación y 1.000 días</div><h3>¿Es normal que amamantar duela?</h3><div class="row"><span>USD 4.90</span><a class="arrow" href="https://www.earlygroundinstitute.com/product-page/dolor-al-amamantar?utm_source=web&utm_medium=web-es">Comprar </a></div></article>
 <article class="card" data-c="embarazo"><a class="cv" href="https://www.earlygroundinstitute.com/product-page/mi-hijo-no-quiere-comer?utm_source=web&utm_medium=web-es"><img loading="lazy" src="img/clave-10.jpg" alt="Portada: ¿Por qué mi hijo ya no come lo de antes?"></a>
 <div class="cat">Embarazo, Alimentación y 1.000 días</div><h3>¿Por qué mi hijo ya no come lo de antes?</h3><div class="row"><span>USD 4.90</span><a class="arrow" href="https://www.earlygroundinstitute.com/product-page/mi-hijo-no-quiere-comer?utm_source=web&utm_medium=web-es">Comprar </a></div></article>
+<article class="card" data-c="apego"><a class="cv" href="https://www.earlygroundinstitute.com/product-page/por-que-llora-si-salgo-de-la-habitacion?utm_source=web&utm_medium=web-es"><img loading="lazy" src="img/clave-25.jpg" alt="Portada: ¿Por qué llora si salgo de la habitación?"></a>
+<div class="cat">Apego y Autonomía</div><h3>¿Por qué llora si salgo de la habitación?</h3><div class="row"><span>USD 4.90</span><a class="arrow" href="https://www.earlygroundinstitute.com/product-page/por-que-llora-si-salgo-de-la-habitacion?utm_source=web&utm_medium=web-es">Comprar </a></div></article>
+<article class="card" data-c="apego"><a class="cv" href="https://www.earlygroundinstitute.com/product-page/atender-su-llanto-le-hace-dependiente?utm_source=web&utm_medium=web-es"><img loading="lazy" src="img/clave-26.jpg" alt="Portada: ¿Atender su llanto le hace dependiente?"></a>
+<div class="cat">Apego y Autonomía</div><h3>¿Atender su llanto le hace dependiente?</h3><div class="row"><span>USD 4.90</span><a class="arrow" href="https://www.earlygroundinstitute.com/product-page/atender-su-llanto-le-hace-dependiente?utm_source=web&utm_medium=web-es">Comprar </a></div></article>
+<article class="card" data-c="apego"><a class="cv" href="https://www.earlygroundinstitute.com/product-page/por-que-llora-justo-cuando-vuelvo?utm_source=web&utm_medium=web-es"><img loading="lazy" src="img/clave-27.jpg" alt="Portada: ¿Por qué llora justo cuando vuelvo?"></a>
+<div class="cat">Apego y Autonomía</div><h3>¿Por qué llora justo cuando vuelvo?</h3><div class="row"><span>USD 4.90</span><a class="arrow" href="https://www.earlygroundinstitute.com/product-page/por-que-llora-justo-cuando-vuelvo?utm_source=web&utm_medium=web-es">Comprar </a></div></article>
+<article class="card" data-c="apego"><a class="cv" href="https://www.earlygroundinstitute.com/product-page/como-acompanarle-si-vuelvo-a-trabajar?utm_source=web&utm_medium=web-es"><img loading="lazy" src="img/clave-28.jpg" alt="Portada: ¿Cómo acompañarle si vuelvo a trabajar?"></a>
+<div class="cat">Apego y Autonomía</div><h3>¿Cómo acompañarle si vuelvo a trabajar?</h3><div class="row"><span>USD 4.90</span><a class="arrow" href="https://www.earlygroundinstitute.com/product-page/como-acompanarle-si-vuelvo-a-trabajar?utm_source=web&utm_medium=web-es">Comprar </a></div></article>
 <article class="card inl" data-c="sueno" data-inl="1" hidden><div><div class="cat">Pack del tema · ahorras 34%</div><h3>Las 4 juntas</h3>
 <p>Todas las Claves de Sueño y Separación, para entender el tema completo.</p></div>
 <div class="price"><b>USD 12.90</b><s>USD 19.60</s></div><a class="btn sm arrow" href="https://www.earlygroundinstitute.com/product-page/pack-sue%C3%B1o-y-separaci%C3%B3n-4-claves-para-familias?utm_source=web&utm_medium=web-es">Quiero el pack </a></article>
@@ -351,13 +362,16 @@ fbq('init','904790012657176');fbq('track','PageView');fbq('track','ViewContent',
 <article class="card inl" data-c="embarazo" data-inl="1" hidden><div><div class="cat">Pack del tema · ahorras 34%</div><h3>Las 4 juntas</h3>
 <p>Todas las Claves de Embarazo, Alimentación y 1.000 días, para entender el tema completo.</p></div>
 <div class="price"><b>USD 12.90</b><s>USD 19.60</s></div><a class="btn sm arrow" href="https://www.earlygroundinstitute.com/product-page/pack-embarazo-alimentaci%C3%B3n-y-primeros-1000-d%C3%ADas?utm_source=web&utm_medium=web-es">Quiero el pack </a></article>
+<article class="card inl" data-c="apego" data-inl="1" hidden><div><div class="cat">Pack del tema · ahorras 34%</div><h3>Las 4 juntas</h3>
+<p>Todas las Claves de Apego y Autonomía, para entender el tema completo.</p></div>
+<div class="price"><b>USD 12.90</b><s>USD 19.60</s></div><a class="btn sm arrow" href="https://www.earlygroundinstitute.com/product-page/pack-apego-y-autonomia?utm_source=web&utm_medium=web-es">Quiero el pack </a></article>
 </div></div></section>
 <section id="dentro"><div class="wrap"><div class="inside">
 <div class="pages" aria-hidden="true"><img loading="lazy" src="img/dentro-1.jpg" alt=""><img loading="lazy" src="img/dentro-2.jpg" alt=""><img loading="lazy" src="img/dentro-3.jpg" alt=""></div>
 <div><div class="kick">Por dentro</div><h2>Así es una Clave.</h2>
 <p class="lead" style="margin-top:16px">Texto claro, etapas por edad, ideas para el día a día y una página sobre cuándo consultar. Al final, las fuentes. Imagina leerla esta noche y saber mañana qué probar. Por ejemplo, la Clave sobre el sueño se apoya en:</p>
 <ul class="refs"><li>Mindell, J. A. y Owens, J. A. (2015). <i>A clinical guide to pediatric sleep.</i></li><li>Paruthi, S. et al. (2016). Academia Americana de Medicina del Sueño. <i>Recommended amount of sleep for pediatric populations.</i></li><li>National Sleep Foundation (2015). <i>Sleep time duration recommendations.</i></li></ul>
-<p class="small">Las 24 Claves citan 66 referencias, entre ellas publicaciones de:</p>
+<p class="small">Cada Clave cita sus fuentes al final, entre ellas publicaciones de:</p>
 <div class="orgs"><span>Organización Mundial de la Salud</span><span>Academia Americana de Pediatría</span><span>CDC de Estados Unidos</span><span>UNICEF</span><span>Academia Americana de Medicina del Sueño</span><span>National Scientific Council on the Developing Child</span></div>
 <p class="small">Citamos su investigación publicada; estas instituciones no avalan ni patrocinan nuestras Claves.</p>
 </div></div></div></section>
@@ -378,7 +392,7 @@ fbq('init','904790012657176');fbq('track','PageView');fbq('track','ViewContent',
 <section id="packs" class="dark"><div class="wrap">
 <div class="head"><div class="kick">Packs por tema</div><h2>Cuando una pregunta lleva a otra.</h2>
 <p>Leídas juntas, las Claves de un mismo tema convierten los consejos sueltos en un panorama claro. ¿Empiezas por un tema o por la colección completa?</p>
-<span class="anchor">Una Clave suelta: USD 4.90 · En pack: hasta 43% menos · Las 24: USD 39</span></div>
+<span class="anchor">Una Clave suelta: USD 4.90 · En pack: hasta 43% menos · Las 28: USD 45</span></div>
 <div class="packs">
 <div class="pack"><div class="stack"><img loading="lazy" src="img/clave-03.jpg" alt=""><img loading="lazy" src="img/clave-04.jpg" alt=""><img loading="lazy" src="img/clave-05.jpg" alt=""></div><div class="n">4 Claves</div>
 <h3>Sueño y Separación</h3><p>Despertares nocturnos, siestas, el «solo quiere estar conmigo» y la entrada a la guardería.</p>
@@ -392,6 +406,10 @@ fbq('init','904790012657176');fbq('track','PageView');fbq('track','ViewContent',
 <h3>Embarazo, Alimentación y 1.000 días</h3><p>Estrés en el embarazo, la nueva identidad, la lactancia y los cambios en la alimentación.</p>
 <div class="price"><b>USD 12.90</b><s>USD 19.60</s><span class="save">−34%</span></div>
 <a class="btn sm arrow" href="https://www.earlygroundinstitute.com/product-page/pack-embarazo-alimentaci%C3%B3n-y-primeros-1000-d%C3%ADas?utm_source=web&utm_medium=web-es">Quiero este pack </a></div>
+<div class="pack"><div class="stack"><img loading="lazy" src="img/clave-25.jpg" alt=""><img loading="lazy" src="img/clave-26.jpg" alt=""><img loading="lazy" src="img/clave-27.jpg" alt=""></div><div class="n">4 Claves</div>
+<h3>Apego y Autonomía</h3><p>Cuando llora si sales de la habitación, el miedo a «malcriar» al consolar, el llanto al reencontrarte y la vuelta al trabajo.</p>
+<div class="price"><b>USD 12.90</b><s>USD 19.60</s><span class="save">−34%</span></div>
+<a class="btn sm arrow" href="https://www.earlygroundinstitute.com/product-page/pack-apego-y-autonomia?utm_source=web&utm_medium=web-es">Quiero este pack </a></div>
 <div class="pack"><div class="stack"><img loading="lazy" src="img/clave-13.jpg" alt=""><img loading="lazy" src="img/clave-14.jpg" alt=""><img loading="lazy" src="img/clave-24.jpg" alt=""></div><div class="n">6 Claves</div>
 <h3>Desarrollo, Movimiento y Lenguaje</h3><p>Cuándo llega el habla, los hitos, el gateo, caminar en puntas de pie y cuándo consultar.</p>
 <div class="price"><b>USD 16.90</b><s>USD 29.40</s><span class="save">−43%</span></div>
@@ -400,9 +418,9 @@ fbq('init','904790012657176');fbq('track','PageView');fbq('track','ViewContent',
 <h3>Pantallas, Juego y Aprendizaje</h3><p>Pantallas y cerebro, cuánto tiempo es demasiado, juego solitario, repetición y dibujo.</p>
 <div class="price"><b>USD 16.90</b><s>USD 29.40</s><span class="save">−43%</span></div>
 <a class="btn sm arrow" href="https://www.earlygroundinstitute.com/product-page/pack-pantallas-juego-y-aprendizaje-6-claves-para-familias?utm_source=web&utm_medium=web-es">Quiero este pack </a></div>
-<div class="pack all"><span class="ribbon">Mejor valor</span><div class="mosaic" style="margin:14px 0 4px"><img loading="lazy" src="img/clave-01.jpg" alt=""><img loading="lazy" src="img/clave-02.jpg" alt=""><img loading="lazy" src="img/clave-03.jpg" alt=""><img loading="lazy" src="img/clave-04.jpg" alt=""><img loading="lazy" src="img/clave-05.jpg" alt=""><img loading="lazy" src="img/clave-06.jpg" alt=""><img loading="lazy" src="img/clave-07.jpg" alt=""><img loading="lazy" src="img/clave-08.jpg" alt=""><img loading="lazy" src="img/clave-09.jpg" alt=""><img loading="lazy" src="img/clave-10.jpg" alt=""><img loading="lazy" src="img/clave-11.jpg" alt=""><img loading="lazy" src="img/clave-12.jpg" alt=""><img loading="lazy" src="img/clave-13.jpg" alt=""><img loading="lazy" src="img/clave-14.jpg" alt=""><img loading="lazy" src="img/clave-15.jpg" alt=""><img loading="lazy" src="img/clave-16.jpg" alt=""></div>
-<h3>Colección completa</h3><p>Las 24 Claves, ordenadas por tema, para los momentos que todavía vendrán. Sale USD 1.63 por Clave.</p>
-<div class="price"><b>USD 39</b><s>USD 117.60</s><span class="save">−67%</span></div>
+<div class="pack all"><span class="ribbon">Mejor valor</span><div class="mosaic" style="margin:14px 0 4px"><img loading="lazy" src="img/clave-01.jpg" alt=""><img loading="lazy" src="img/clave-02.jpg" alt=""><img loading="lazy" src="img/clave-03.jpg" alt=""><img loading="lazy" src="img/clave-04.jpg" alt=""><img loading="lazy" src="img/clave-05.jpg" alt=""><img loading="lazy" src="img/clave-06.jpg" alt=""><img loading="lazy" src="img/clave-07.jpg" alt=""><img loading="lazy" src="img/clave-08.jpg" alt=""><img loading="lazy" src="img/clave-09.jpg" alt=""><img loading="lazy" src="img/clave-10.jpg" alt=""><img loading="lazy" src="img/clave-11.jpg" alt=""><img loading="lazy" src="img/clave-12.jpg" alt=""><img loading="lazy" src="img/clave-13.jpg" alt=""><img loading="lazy" src="img/clave-14.jpg" alt=""><img loading="lazy" src="img/clave-15.jpg" alt=""><img loading="lazy" src="img/clave-16.jpg" alt=""><img loading="lazy" src="img/clave-17.jpg" alt=""><img loading="lazy" src="img/clave-18.jpg" alt=""><img loading="lazy" src="img/clave-19.jpg" alt=""><img loading="lazy" src="img/clave-20.jpg" alt=""><img loading="lazy" src="img/clave-21.jpg" alt=""><img loading="lazy" src="img/clave-22.jpg" alt=""><img loading="lazy" src="img/clave-23.jpg" alt=""><img loading="lazy" src="img/clave-24.jpg" alt=""><img loading="lazy" src="img/clave-25.jpg" alt=""><img loading="lazy" src="img/clave-26.jpg" alt=""><img loading="lazy" src="img/clave-27.jpg" alt=""><img loading="lazy" src="img/clave-28.jpg" alt=""></div>
+<h3>Colección completa</h3><p>Las 28 Claves en un solo PDF con índice, ordenadas por tema, para los momentos que todavía vendrán. Sale USD 1.61 por Clave.</p>
+<div class="price"><b>USD 45</b><s>USD 137.20</s><span class="save">−67%</span></div>
 <a class="btn sm arrow" href="https://www.earlygroundinstitute.com/product-page/colecci%C3%B3n-completa-las-24-claves-para-familias?utm_source=web&utm_medium=web-es">Quiero la colección </a></div>
 </div></div></section>
 <section><div class="wrap"><div class="faqgrid">
